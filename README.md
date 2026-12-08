@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3115-maximum-prime-difference](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/3115-maximum-prime-difference) |
 | [3200-maximum-height-of-a-triangle](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/3200-maximum-height-of-a-triangle) |
+| [3285-find-indices-of-stable-mountains](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/3285-find-indices-of-stable-mountains) |
 | [3364-minimum-positive-sum-subarray](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/3471-find-the-largest-almost-missing-integer) |
