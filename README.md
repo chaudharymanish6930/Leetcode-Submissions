@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3803-count-residue-prefixes](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/3803-count-residue-prefixes) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3856-trim-trailing-vowels](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/3856-trim-trailing-vowels) |
+| [3894-traffic-signal-color](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/3894-traffic-signal-color) |
 | [3941-password-strength](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/3941-password-strength) |
 ## Greedy
 |  |
@@ -272,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/3498-reverse-degree-of-a-string) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
