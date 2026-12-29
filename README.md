@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/0836-rectangle-overlap) |
 | [0908-smallest-range-i](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/0908-smallest-range-i) |
 | [1137-n-th-tribonacci-number](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/1137-n-th-tribonacci-number) |
+| [1276-number-of-burgers-with-no-waste-of-ingredients](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/1276-number-of-burgers-with-no-waste-of-ingredients) |
 | [1317-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/1317-convert-integer-to-the-sum-of-two-no-zero-integers) |
 | [1323-maximum-69-number](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/1323-maximum-69-number) |
 | [1360-number-of-days-between-two-dates](https://github.com/chaudharymanish6930/Leetcode-Submissions/tree/master/1360-number-of-days-between-two-dates) |
