@@ -1,20 +1,20 @@
 class Solution {
     public int secondHighest(String s) {
-        int x=-1;
-        int y=-1;
+        boolean[] arr =new boolean[10];
         for(char ch: s.toCharArray()){
             if(Character.isDigit(ch)){
-                int digit= ch -'0';
-
-                if(digit>x){
-                    y=x;
-                    x=digit;
-                }
-                else if(digit<x && digit>y){
-                    y=digit;
+                arr[ch-'0']=true;
+            }
+        }
+        int count=0;
+        for(int i=9; i>=0; i--){
+            if(arr[i]){
+                count++;
+                if(count==2){
+                    return i;
                 }
             }
         }
-        return y;
+        return -1;
     }
 }
